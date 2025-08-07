@@ -1,6 +1,6 @@
-# conda activate llm3
 
- LegalGPT – Bilingual AI Legal Assistant for Indian Laws 🇮🇳
+
+ ## LegalGPT – Bilingual AI Legal Assistant for Indian Laws 🇮🇳
 
 
 
@@ -30,3 +30,7 @@ Key Features:
 5. Custom Legal Workflows: Designed to answer CrPC, IPC, RTI, Labor Law queries with precision
 6. Multilingual Token Handling: Efficient pre/post-processing to handle complex Hindi/English structures
 7. User-Friendly Web Interface with real-time chat and response memory
+
+
+
+#conda activate llm3
