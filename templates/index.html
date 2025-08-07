@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LegalGPT Assistant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 30px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+        }
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .result {
+            background: #e9ffe9;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 5px solid green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>LegalGPT – Your Legal Assistant</h2>
+        <form method="POST">
+            <label for="query">Enter your legal query (Hindi/English):</label>
+            <input type="text" id="query" name="query" required>
+            <input type="submit" value="Get Answer">
+        </form>
+
+        {% if result %}
+        <div class="result">
+            <strong>Answer:</strong> {{ result }}
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
